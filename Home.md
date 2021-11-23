@@ -26,7 +26,7 @@
 
 步骤 3：点击`立即提交`按钮即可。
 
-![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/master/doc/images/page.png)
+![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/main/doc/images/page.png)
 
 ## 示例
 
@@ -36,8 +36,8 @@
 
 组件视图
 
-![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/master/doc/images/02.png)
+![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/main/doc/images/02.png)
 
 关系视图
 
-![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/master/doc/images/03.png)
+![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/main/doc/images/03.png)
