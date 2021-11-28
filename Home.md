@@ -26,7 +26,7 @@
 
 步骤 3：点击`立即提交`按钮即可。
 
-![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/main/doc/images/page.png)
+![](https://github.com/woodwhales/woodwhales-maven-project-parser/raw/main/doc/images/01.png)
 
 ## 示例
 
